@@ -6,6 +6,8 @@ import tabulator from "../assets/images/tabulator.webp"
 import turing from "../assets/images/turing-smaller.jpg"
 import vannevar from "../assets/images/v-bush.jpg"
 import notes from "../assets/images/ada-noteg.jpg"
+import flowers from "../assets/images/tommy-flowers-titled.png"
+import tube from "../assets/images/vacuum-tube.png"
 
 
 export const timeline = [
@@ -76,7 +78,7 @@ export const timeline = [
 
     {
         year: "1931",
-        location: "United States of America 🇺🇸",
+        location: "U.S & U.K",
         events: [
             "Vannevar Bush, an MIT engineering Professor, builds the Differential Analyzer, world's first analog electrical-mechanical computer",
             "The Differential Analyzer (size of a small bedroom) could solve equations containing 18 variables",
@@ -95,6 +97,29 @@ export const timeline = [
 
         ]
     },
+
+
+    {
+        year: "1935",
+        location: "United Kingdom 🇬🇧",
+        events: [
+            "British engineer Tommy Flowers pioneers the use of vaccuum tubes as on-off switches in electronical circuits (faster than then-common circuits made from mechanical switches and relays",
+            "Tommy Flowers later designs and build Collosus (WWII)"
+            
+        ],
+        images:[
+            {
+                src: flowers,
+                alt: "Tommy Flowers"
+            },
+
+            {
+                src: tube,
+                alt: "Vacuum Tube"
+            }
+
+        ]
+    }
 
 
 
