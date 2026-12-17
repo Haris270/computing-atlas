@@ -8,6 +8,10 @@ import vannevar from "../assets/images/v-bush.jpg"
 import notes from "../assets/images/ada-noteg.jpg"
 import flowers from "../assets/images/tommy-flowers-titled.png"
 import tube from "../assets/images/vacuum-tube.png"
+import shannon from "../assets/images/shannon.png"
+import stibitz from "../assets/images/stibitz.png"
+import zuse from "../assets/images/zuse-cited.jpg"
+import aiken from "../assets/images/aiken-final.png"
 
 
 export const timeline = [
@@ -119,7 +123,64 @@ export const timeline = [
             }
 
         ]
-    }
+    },
+
+    {
+        year: "1937",
+        location: "United Kingdom 🇬🇧 & United States 🇺🇸",
+        events: [
+            "Alan Turing publishes 'On Computable Numbers...' paper",
+            "In the paper, Turing describes a Universal Computer, emboding the dream of Babbage and Ada for a completely general-purpose Universal Machine",
+            "The paper had the concept of a Logical Computing Machine (later known as the Turing Machine)",
+            "Claude Shannon, an MIT graduate student, works at Bell Labs in the summer of 1937",
+            "Observing phone system circuits using electrical switches, he deduced that electrical circuits could execute logical operations, using on-off switches",
+            
+            "Shannon completes his Masters' thesis, titled: 'A Symbolic Analysis of Relay and Switching Circuits'",
+            "Through his thesis, Shannon stated that complex mathematical operations could be performed by relay circuits",
+            "This concept laid the foundation for all digital computers",
+            "Goerge Stibitz, a mathematician at Bell Labs, forma a simple logical circuit, the 'K-model', using old electromagnetic relays and tubes"
+
+
+            
+        ],
+        images:[
+            {
+                src: shannon,
+                alt: "Claude Shannon"
+            },
+
+            {
+                src: stibitz,
+                alt: "George Stibitz"
+            }
+
+        ]
+    },
+    {
+        year: "1937 (Continued)",
+        location: "U.S 🇺🇸 & Germany 🇩🇪",
+        events: [
+            "Howard Aiken writes a memo to Harvard superiors and IBM executives to have them fund a modern version of Babbage's digital machine",
+            "John Atanasoff comes up with the idea of building a calculating device that used vacuum tubes (in part)",
+            "Konrad Zuse, a German engineer, works towards completing the Z1 prototype, a mechanical calculator",
+
+        ],
+    
+    images:[
+        {
+            src: zuse,
+            alt: "Konrad Zuse"
+        },
+
+        {
+            src: aiken,
+            alt: "Howard Aiken"
+        }
+
+    ]
+
+}
+
 
 
 
