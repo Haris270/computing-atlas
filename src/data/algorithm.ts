@@ -1,6 +1,7 @@
 import floyd from "../assets/images/floyd-bg.png"
 import euclid from "../assets/images/euclid.jpg"
 import dijkstra from "../assets/images/djk-n.png"
+import bentley from "../assets/images/jon-bentley.png"
 
 
 export const algorithm = [
@@ -29,5 +30,14 @@ export const algorithm = [
         creator: "Edsger W. Dijkstra",
         description: "The foundational graph traversal algorithm that systematically calculates the shortest path between nodes with unparalleled efficiency.",
         image: dijkstra
+    },
+
+    {
+        id: 4,
+        slug: "array-triple-reversal-algo",
+        title: "Array Triple Reversal Algorithm",
+        creator: "Jon Bentley",
+        description: "The triple array reversal algorithm was popularized by Bentley in his 1986 book \"Programmin Pearls\".",
+        image: bentley
     }
 ];
