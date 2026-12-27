@@ -2,6 +2,7 @@ import floyd from "../assets/images/floyd-bg.png"
 import euclid from "../assets/images/euclid.jpg"
 import dijkstra from "../assets/images/djk-n.png"
 import bentley from "../assets/images/jon-bentley.png"
+import neumann from "../assets/images/neumann-smaller.png"
 
 
 export const algorithm = [
@@ -39,5 +40,14 @@ export const algorithm = [
         creator: "Jon Bentley",
         description: "The triple array reversal algorithm was popularized by Bentley in his 1986 book \"Programmin Pearls\".",
         image: bentley
+    },
+
+    {
+        id: 5,
+        slug: "merge-sort-algo",
+        title: "Merge Sort Algorithm",
+        creator: "John Von Neumann",
+        description: "Merge Sort is a sorting algorithm that uses the divide-and-conquer approach.",
+        image: neumann
     }
 ];
